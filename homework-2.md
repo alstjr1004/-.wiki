@@ -1,5 +1,6 @@
 1.엑셀 파일 수정
-![sssss](https://user-images.githubusercontent.com/112857940/189801259-45b52d0c-1f66-412e-bebd-0a660ba99cc0.PNG)
+![ssss](https://user-images.githubusercontent.com/112857940/190037052-229d57d0-cf54-47f6-a2f6-f57366fb13fd.PNG)
+
 2.데이터 결합
 ![캡처s](https://user-images.githubusercontent.com/112857940/189801328-a4126da4-58a8-4429-baae-327edd3c1680.PNG)
 3.피벗 테이블 불러오기
